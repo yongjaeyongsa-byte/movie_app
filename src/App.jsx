@@ -1,47 +1,22 @@
 import React from 'react'
 
 class App extends React.Component() {
-    constructor (props) {
-        super(props)
-        console.log('hello')
-    }
     state = {
-        count: 0,
+        isLoading: true,
+        movies: [],
     }
-    add = () => {
-        this.setState(current => ({
-            count: current.count + 1,
-        }))
-    }
-    minus = () => {
-        this.setState(current => ({
-            count: current.count - 1,
-        }))
-    }
-    //컴포넌트가 처음 화면에 그려지면 실행되는 함수
+
     componentDidMount() {
-        console.log('component rendered')
+        // 영화 데이터 로딩
+        setTimeout(() => {
+            this.setState({ isLoading: false})
+        }, 5000)
     }
-    
-    componentDidUpdate() {
-        console.log('I just updated')
-    }
-
-    componentWillUnmount() {
-        console.log('Goodbye, Cruel World')
-    }
-
-
 
     render() {
-        return (
-            <div>
-                <h1>I'm a class Component</h1>
-                <button onClick={this.add}>Add</button>
-                <button onClick={this.minus}>Minus</button>
-            </div>
-        )
+        const {isLoading} = this.state
+        // we are ready 부분에 영화 데이터를 출력
+        return <div>{isLoading ? 'Loading...' : 'We are ready'}</div>
     }
 }
-
 export default App
