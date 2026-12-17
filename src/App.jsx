@@ -11,8 +11,11 @@ class App extends React.Component {
         movies: [],
     }
     getMovies = async () => {
-        const movies = await axios.get(MOVIE_URL)
-        console.log(movies)
+        const {
+            data: {result: movies},
+        } = await axios.get(MOVIE_URL)
+        //console.log(movies.data.results)
+        this.setState({movies, isLoading: false})
     }
 
     componentDidMount() {
