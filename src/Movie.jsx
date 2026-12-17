@@ -3,8 +3,8 @@
  */
 
 
-function Movie(props) {
-    return <h1>{props.title}</h1>
+function Movie({ id, title, year, summary,poster}) {
+    return <h4>{title}</h4>
 }
 
 export default Movie
