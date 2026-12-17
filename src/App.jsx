@@ -1,16 +1,22 @@
 import React from 'react'
+import axios from 'axios'
 
-class App extends React.Component() {
+const API_KEY = import.meta.env.VITE_TMDB_API_KEY // .env.local 에 적은 API 키를 가져온다
+const MOVIE_URL = `https://api.themoviedb.org/3/discover/movie?api_key=${API_KEY}&language=ko-KR`
+
+
+class App extends React.Component {
     state = {
         isLoading: true,
         movies: [],
     }
+    getMovies = async () => {
+        const movies = await axios.get(MOVIE_URL)
+        console.log(movies)
+    }
 
     componentDidMount() {
-        // 영화 데이터 로딩
-        setTimeout(() => {
-            this.setState({ isLoading: false})
-        }, 5000)
+       this.getMovies()
     }
 
     render() {
