@@ -1,6 +1,6 @@
 import React from 'react'
 import axios from 'axios'
-import Movie from ' ../Components/Movie'
+import Movie from '../components/Movie'
 import './Home.css'
 
 const API_KEY = import.meta.env.VITE_TMDB_API_KEY    // .env.local에 적은 API 키를 가져온다

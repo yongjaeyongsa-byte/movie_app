@@ -1,10 +1,13 @@
-import { Link } from "react-router";
+import { Link } from 'react-router'
+import './Navigation.css'
 
 function Navigation() {
     return (
-        <div>
-            <link to="/">Home</link>
-            <Link to="about">About</Link>
+        <div className="nav">
+            <Link to="/">Home</Link>
+            <Link to="/about">About</Link>
         </div>
     )
 }
+
+export default Navigation
