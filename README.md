@@ -1,3 +1,3 @@
 # Movie App 2026
 
-React Js Fundamentals Course 2026
+React JS Fundamentals Course 2026

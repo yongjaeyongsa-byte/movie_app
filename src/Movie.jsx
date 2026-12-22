@@ -1,10 +1,10 @@
 import './Movie.css'
 
 /**
- * @param {{ year: string, title: string, summary: string, poster: string }} props
+ * @param {{ year: string, title: string, summary: string, poster: string, genres: string[] }} props
  */
 
-function Movie({title, year, summary, poster }) {
+function Movie({ title, year, summary, poster, genres }) {
     return (
         <div class="movie">
             <img src={poster} alt={title} title={title} />
@@ -12,6 +12,11 @@ function Movie({title, year, summary, poster }) {
                 <h3 class="movie__title">{title}</h3>
                 <h5 class="movie__year">{year}</h5>
                 <p class="movie__summary">{summary}</p>
+                <ul class="movie_genres">
+                    {genres.map((genre,index) => {
+                        return <li key={index} class="movie__genre">{genre}</li>
+                    })}
+                </ul>
             </div>
         </div>
     )
