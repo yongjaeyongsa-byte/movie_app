@@ -1,25 +1,3 @@
-* {
-    box-sizing: border-box;
-}
-
-
-body {
-    margin: 0;
-    padding: 0;
-    background-color: #eff3f7;
-    height: 100%;
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu,
-    Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
-}
-
-
-.movies {
-    width: 80%;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 70px 0 50px;
-}
-
 .movies .movie {
     display: grid;
     grid-template-columns: 150px 1fr;
@@ -31,16 +9,16 @@ body {
     padding: 20px;
     border-radius: 5px;
     color: #adaeb9;
-    box-shadow: 0 13px 27px -5px rgba(50, 50, 93, 0.25), 0 8px 16px -8px rgba(0,0,0, 0.3), 0 -6px 16px -6px rg(0,0,0, 0.025);
+    box-shadow: 0 13px 27px -5px rgba(50, 50, 93, 0.25), 0 8px 16px -8px rgba(0, 0, 0, 0.3), 
+    0 -6px 16px -6px rgba(0, 0, 0, 0.025);
 }
 
 .movie img {
     margin-top: -50px;
     width: 100%;
-    box-shadow: 0 30px 60px -12px rgba(50,50, 93, 0.25), 0 18px 36px -18px rgba(0,0,0, 0.3), 0 -12px 36px -8px rgba(0,0,0, 0.025);
+    box-shadow: 0 30px 60px -12px rgba(50, 50, 93, 0.25), 0 18px 36px -18px rgba(0, 0, 0, 0.3), 
+    0 -12px 36px -8px rgba(0, 0, 0, 0.025);
 }
-
-
 
 .movie .movie__title, .movie .movie__year {
     margin: 0;
@@ -53,7 +31,6 @@ body {
     color: #2c2c2c;
 }
 
-
 .movie .movie__genres {
     list-style: none;
     padding: 0;
@@ -63,14 +40,13 @@ body {
 }
 
 .movie__genres li, .movie .movie__year {
-    margiN-right: 10px;
+    margin-right: 10px;
     font-size: 14px;
 }
-
 
 .footer {
     padding: 20px;
     text-align: center;
-    font-size: 112px;
+    font-size: 12px;
     color: #888888;
 }
